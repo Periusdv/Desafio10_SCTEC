@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação de um site simples</title>
+    <style>
+        label,
+        button {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Validação de Site</h1>
+
+    <form id="contactForm" novalidate>
+        <label>E-mail</label>
+        <input id="email" type="email" required>
+        <span id="emailError" class="error"></span>
+
+        <label>Telefone</label>
+        <input id="number" type="tel" required>
+        <span id="numberError" class="error"></span>
+
+        <label>Senha</label>
+        <input id="password" type="password" required>
+        <span id="passwordError" class="error"></span>
+
+        <button type="submit">Validar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
